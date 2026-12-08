@@ -20,16 +20,6 @@ I am a **Software Development Engineer** with a **Master of Computer Application
 
 ---
 
-## Current Developer Status
-
-| Status | Focus |
-| :--- | :--- |
-| **Availability** | Open to collaboration on impactful backend & full-stack engineering |
-| **Building** | Scalable web services, full-stack tooling, and clean system architectures |
-| **Exploring** | Distributed systems, performance tuning, and cloud-native patterns |
-
----
-
 ## Technical Expertise
 
 ### Frontend
@@ -67,19 +57,6 @@ I am a **Software Development Engineer** with a **Master of Computer Application
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## Featured Projects
-
-| Project | Category | Description | Technologies | Repository |
-| :--- | :--- | :--- | :--- | :--- |
-| **TrackNPrint** | Full-Stack / Real-Time | Bulk print job management and live status monitoring system with HTML template placeholder extraction, Excel data import, WebSocket updates, and PDF/PostScript CUPS printing. | `Angular` `TypeScript` `Java` `Vert.x` `WebSockets` | [basillal/TrackNPrint](https://github.com/basillal/TrackNPrint) |
-| **Cardify** | Desktop Application | JavaFX desktop application that imports Excel rows and generates print-ready ID cards from HTML templates with placeholder detection, live preview, QR support, and export. | `Java` `JavaFX` `Maven` `HTML` `CSS` | [basillal/Cardify](https://github.com/basillal/Cardify) |
-| **swing-scanner** | Algorithmic Tooling | End-of-day (EOD) swing trading scanner and risk intelligence engine for Indian Equities (NSE) with market regime evaluation, ATR/support stop-loss sizing, and multi-factor filtering. | `Python` `HTML` `CSS` `JavaScript` | [basillal/swing-scanner](https://github.com/basillal/swing-scanner) |
-| **Mailer-Service** | Cloud / Backend Service | Bulk email delivery service powered by AWS for managing email templates, recipient lists, and automated dispatch with frontend and backend integration. | `JavaScript` `Node.js` `AWS` `Python` | [basillal/Mailer-Service](https://github.com/basillal/Mailer-Service) |
-| **Manoeuvre** | Web Application | College event management platform enabling student registrations, coordinator workflows, and admin participant tracking. | `Python` `Django` `SQLite` `HTML/CSS` | [basillal/Manoeuvre](https://github.com/basillal/Manoeuvre) |
-| **vertx-project** | Backend Engineering | Reactive Java backend service built with Eclipse Vert.x and Maven. | `Java` `Vert.x` `Maven` | [basillal/vertx-project](https://github.com/basillal/vertx-project) |
 
 ---
 
