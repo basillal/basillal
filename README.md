@@ -17,7 +17,7 @@
 | Area | Technologies |
 | :--- | :--- |
 | **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Vert.x](https://img.shields.io/badge/Eclipse%20Vert.x-782B90?style=flat-square&logo=eclipsevertdotx&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
-| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000) |
 | **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 | **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000000) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 
@@ -31,20 +31,6 @@
   <img src="https://streak-stats.demolab.com?user=basillal&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak Stats" />
   <img src="./assets/contribution-graph.svg" alt="Contribution Activity Graph for basillal" width="100%" />
 </div>
-
----
-
-## Recent Activity
-
-<!-- RECENT_ACTIVITY:START -->
-| Repository | Primary Language | Stars | Last Updated |
-| :--- | :--- | :---: | :---: |
-| [swing-scanner](https://github.com/basillal/swing-scanner) | `Python` | 0 | 2026-11-16 |
-| [LeadSphere](https://github.com/basillal/LeadSphere) | `JavaScript` | 0 | 2026-11-16 |
-| [Cardify](https://github.com/basillal/Cardify) | `Java` | 1 | 2026-11-07 |
-| [RJ-s-Beauty-Salon-Website](https://github.com/basillal/RJ-s-Beauty-Salon-Website) | `HTML` | 0 | 2026-06-30 |
-| [Kisans-Villa-Homestay](https://github.com/basillal/Kisans-Villa-Homestay) | `HTML` | 0 | 2026-06-28 |
-<!-- RECENT_ACTIVITY:END -->
 
 ---
 
