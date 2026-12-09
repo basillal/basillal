@@ -1,0 +1,20 @@
+<svg width="960" height="170" viewBox="0 0 960 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Basil Lal — Software Development Engineer">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="960" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#1f6feb"/>
+    </linearGradient>
+    <clipPath id="banner-clip">
+      <rect width="960" height="170" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#banner-clip)">
+    <rect width="960" height="170" fill="url(#bg-grad)"/>
+    <path d="M0,120 C240,165 480,85 720,130 C840,152 910,135 960,118 L960,170 L0,170 Z" fill="#0d1117" fill-opacity="0.35"/>
+    <path d="M0,138 C280,105 560,168 960,126 L960,170 L0,170 Z" fill="#0d1117" fill-opacity="0.55"/>
+    <text x="480" y="76" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Basil Lal</text>
+    <text x="480" y="108" text-anchor="middle" fill="#c9d1d9" font-size="16" font-weight="500" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Software Development Engineer  ·  MCA  ·  Backend &amp; Full-Stack</text>
+  </g>
+</svg>
+

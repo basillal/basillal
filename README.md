@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=170&section=header&text=Basil%20Lal&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20Engineer%20%7C%20MCA%20%7C%20Backend%20%26%20Full-Stack&descAlignY=62&descSize=15&descColor=8b949e" alt="Basil Lal Banner" width="100%" />
+<img src="./assets/banner.svg" alt="Basil Lal — Software Development Engineer" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-basillal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/basillal)
 [![Location](https://img.shields.io/badge/Bangalore%2C%20India-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff)](#)
@@ -37,7 +37,3 @@
 <!-- Uncomment and add verified links when ready:
 **Connect:** [GitHub](https://github.com/basillal) · [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:your.email@example.com)
 -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=80&section=footer" alt="Footer Banner" width="100%" />
-</div>
