@@ -2,6 +2,7 @@
 
 <img src="./assets/banner.svg" alt="Basil Lal — Software Development Engineer" width="100%" />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://basillal.github.io/basillal/)
 [![GitHub](https://img.shields.io/badge/GitHub-basillal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/basillal)
 [![Location](https://img.shields.io/badge/Bangalore%2C%20India-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff)](#)
 [![Education](https://img.shields.io/badge/MCA-Software%20Engineering-1f6feb?style=for-the-badge)](#)
